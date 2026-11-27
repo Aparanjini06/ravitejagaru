@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 
+    css- cascading style sheets
+    cascading- flowing
+    styles- properties
+    sheets- doc
+
+
+it is used to describe the presentation of a html document
+it deals with colors, text, fonts, background, animation, layouts and media queries
+
+how to insert css
+1. Inline css
+    styles are added to the html elements itself by using style attrubute
+    <h1 style='color:red;'></h1>
+2. Internal css
+    styles are added to the html document using style tag in head section
+    <style></style>
+    selectors
+    it is used to target the html elements for applying styles
+
+    syntax
+    selector {
+    declaration
+    property:value;
+    }
+    h2{
+    color:green;
+    }
+3. External css
+    in external css styles are defined in external file that has .css extension and linked with link tag 
+
+    -->
+    <!-- 
+    high specificity - high precedence
+
+    inline having high specificity
+    external and internal have precedence based on how we define - preferred internal than external
+
+    types of selectors
+    1) simple selectors
+        a)element selector or tag name selector
+            styles will be applied based on a element
+            h1{
+            color:red;
+            }
+        b)class selector
+            it is denoted with .classname
+            it is used to apply styles to the multiple elements
+        c) id selector
+            it is denoted by #idname
+            it is used to apply styles uniquely 
+
+    2) combinators
+    3) pseudo class
+    4) attribute
+
+        specificity in selectors
+        1) id having high specificity
+        2)class having high
+        3) tagname
+
+    box model 
+    it describes the presentation of an element
+    it contains four components
+    1) content
+        width:20%
+        height:200px;
+    2) padding
+        it is the space around the content
+        padding:10px 20px 30px 40px;
+                top  right bottom left
+
+        padding: 10px   20px    30px;
+                top   left/right  bottom
+        padding:20px;
+
+        padding: 10px 20px;
+                t/b    l/r
+
+
+    border
+        it is line around the padding
+        border:thickness(1px,2px) style(solid,dotted,dashes,double,inset, outset,ridge,groove,none) color:
+        border:1px solid black;
+        border-radius:50%;
+
+        text-align:center;
+
+    margin
+        it is the space around the elements or between the elements
+        margin:20px;
+
+
+    -->
+    <link rel="stylesheet" href="demo.css">
+<style>
+    .h {
+    color:green
+    }
+    #uni
+    {
+        color:aliceblue;
+        background-color: blueviolet;
+        
+    }
+    #dg
+    {
+        text-align: right;
+        color:white;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdV-WHUtsomGtOnDplHJlCzR4cO4mOblcSTAuu3YtdDg&s=10);
+    }
+    h1{
+        color:rgb(123, 8, 79);
+        background-color: rgb(215, 67, 181);
+        width:35%;
+        height: 200px;
+        padding:50px;
+        border:10px double rgb(97, 4, 71);
+        border-radius: 20px;
+        text-align: left;
+        margin: 20px;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC8z7DoIRqklUYo4pEDmlTxKIyZ9myc2Z8MC73goKWOw&s=10);
+        background-repeat: no repeat;
+        display: inline-block;
+        background-size:cover;
+        background-size: contain;
+        background-size: 100% 100%;
+    }
+    span{
+        background-color: red;
+        width: 300px;
+        height: 100px;
+        padding:20px;
+        margin:20px;
+        display: inline-block;
+    }
+    
+</style>
+</head>
+
+<body>
+    <h2 class="h">Cascading style sheet</h2>
+    <h3>External css</h3>
+    <h1>Hello</h1>
+    <h1>Hello</h1>
+    <h1 id="dg">Hello</h1>
+    <h1>Hello</h1>
+    <h1>Hello</h1>
+    <h1>Hello</h1>
+    <p >Lorem ipsum dolor sit amet<span> consectetur adipisicing elit. Reprehenderit distinctio </span> excepturi mollitia, reiciendis eius.</p>
+    <p id="uni">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo deleniti possimus beatae ipsa molestiae sunt voluptatibus dolores sed quod error praesentium, non consequatur totam voluptate saepe necessitatibus! Repellat, maxime obcaecati?</p>
+</body>
+</html>

@@ -1,0 +1,23 @@
+static website:- a website where the content is fixed
+	HTML - structure
+	CSS - Stylings
+
+bootstrap - framework - collection of pre defined code
+
+JavaScript - dynamic websites - user can able to interact
+React - react is a JS library
+
+HTML- a standard markup language that is used to create structure for a webpage
+
+basic structure of HTML
+declaration --- it tell the type and version(5) of doc to the browser
+
+<!DOCTYPE html>
+it acts as a root elements
+<html>
+head is used to define title , metadata and third party websites
+<head>
+<title> </title>
+</head>
+<body></body>
+</html>

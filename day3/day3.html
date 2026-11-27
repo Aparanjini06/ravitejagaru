@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--
+    display behaviour 2types:
+    1. block level elememts - are the elements which occupies total space and always start on a new line
+    -- heading,paragraph,list,table,form,div
+    2. inline level elements - are the elements which occupies necessary space and does not start on a new line 
+    -- anchor,img,input,span
+     --------------------------------------------------------------------------------------------------------------
+    div:
+    ````
+    division elemennt which is used to group the sections for applying styles
+    <div style ="background:lightblue"> 
+        <h1>Heading</h1>
+        <ul>
+            <li>list1</li>
+            <li>list2</li>
+        </ul>
+    </div>
+    <div>
+        @copyright 2024
+    </div>
+    ---------------------------------------------------------------------------------------------------------------
+    span:
+    <div style ="background:lightblue"> 
+        <h1 span style ="color :red">code</span><span style = "color:green">code</span></h1>
+        <ul>
+            <li>list1</li>
+            <li>list2</li>
+        </ul>
+    </div>
+    <div>
+        @copyright 2024
+    </div>
+    ------------------------------------------------------------------------------------------------------------------
+    semantics : are used to convet the meaning about the content to the browser and developer
+    <header> content</header>
+    <nav> content</nav>
+    <section> content</section>
+    <aside> content</aside>
+    <article> content</article>
+    <footer> content</footer>
+    -------------------------------------------------------------------------------------------------------------------
+    forms: are used to collect the data from the user and allowing user to submit the data to the server
+     --signup,login,registrations,contact
+     forms are defined with form tag
+     form fields are defined with input tag
+
+     attributes:
+     1. type - it controls the formfield behaviour
+            1.text
+            2.email
+            3.password
+            4.numbers
+
+
+     2. placeholder - conveys the meaning
+     3. for and id - used to connect the label and input
+     4. name - used to carry the data to the server
+     5. value - it provides the predefined value
+
+
+ 
+
+
+    -->
+
+    <form>
+        <label for="name">enter your name :</label>
+        <input type ="text" name = "username" placeholder = "enter your name" id="name" required>
+        <br><br>
+        <label for = "email">enter your email :</label>
+        <input type = "email" name = "email" placeholder = "enter your email" id = "email" required>
+        <br><br>
+        <label for="password">enter your password</label>
+        <input type= "password" name = "" id = "">
+        </label>
+        <br><br>
+        <label>enter your number</label>
+        <input type ="number" name = "number" placeholder = "enter your number ">
+        <br><br>
+        <label for ="">book your slot</label>
+        <input type = "datetime-local">
+        <br><br>
+        <label for="">choose the folder</label>
+        <input type = "file" name = "" id = "">
+        <br><br>
+        <input type = "date" name = "date" id = "">
+        <input type = "week" name = "week" id = "">
+        <input type = "month" name = "month" id = "">
+        <input type = "time" name = "time" id = "">
+        <input type = "range" name = "range" id = "">
+
+        <form action = "" method = "post">
+
+            <br><br>
+            select your tech skills:
+            <br>
+            <input type = "radio" name = "ss"  value  = "html">
+            <label for = "">html</label>
+            <br>
+            <input type = "radio" name = "ss"  value = "java">
+            <label for = "">java</label>
+            <br>
+            <input type = "radio" name = "ss"  value = "python">
+            <label for = "">python</label>
+            <br>
+        </form>
+        <br>
+
+
+        select your tech skills:
+        <br>
+        <input type = "checkbox" id = "html">
+        <label for = "html">html</label>
+        <br>
+        <input type = "checkbox" id = "css">
+        <label for = "css">css</label><br>
+        <input type = "checkbox" id = "js">
+        <label for = "js">javascript</label>
+        <br>
+
+        <label for="edu">select your education</label>
+        <br>
+        <select name = "edu" id = "edu">
+            <option value = "">--select--</option>
+            <option value = "10th">10th</option>
+            <option value = "12th">12th</option>
+            <option value = "graduation">graduation</option>
+        </select>
+        <br><br>
+        <label for"" > Address</label>
+        <textarea name = "address" id = "" cols = "30" rows = "10" placeholder = "enter your address"></textarea><br><br<
+
+        <br><br>
+        <button type = "submit">submit</button>
+        <button type = "reset">reset</button>
+    
+
+
+     </form>
+</body>
+</html>

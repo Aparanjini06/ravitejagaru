@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" id="registerform">
+        <input type="text" id="inp1">
+        <input type="password" id="inp2">
+        <button type="submit">submit</button>
+    </form> 
+    <script>
+        let registerform =document.getElementById('registerform')
+        registerform.onsubmit=function(e)
+        {
+            e.preventDefault()
+            console.log(e.target[0].value)
+            console.log(e.target[1].value)
+
+            let inp1=document.getElementById('inp1')
+            let inp2=document.getElementById('inp2')
+            console.log(inp1.value)
+            console.log(inp2.value)
+        }
+
+
+
+
+        let emailpatterns=/[a-zA-Z0-9_.-]+@[a-z]+\.[a-z]{2,3}/
+        let emailtext='john123@gmail.com'
+        console.log(emailtext.match(emailpatterns))
+
+        let passwordpattern =/^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[!@#$%^]){8}/
+        let passwordtext='John@123'
+        console.log(passwordtext.match(passwordpattern))
+    </script>
+</body>
+</html>

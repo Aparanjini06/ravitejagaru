@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--
+    static websites
+    dynamic websites js
+
+    features
+    add to cart
+    filters
+    sorting
+    form validations
+    crud
+
+    javascript is a high level interpreted programming language that is used to add dynamic nature to the website.
+
+    It was introduced in 1991 by Brendan Eich
+    es1, es2, es3, es4, es5(pre requisite for learning react) - ecmascript
+
+    How to insert javascript
+    1) inline
+        <button onclick='console.log("inline js")'>Click Me</button>
+    2) internal
+        <script>
+            console.log("internal js");
+        </script>
+    3) external
+        script.js
+        console.log("external js");
+        <script src="script.js"></script>
+
+    variables
+    operators
+    datatypes
+    conditional statements
+    loops
+    functions
+    dom (document object model)
+    asynchronous concepts
+    callbacks promises 
+
+
+    variables are defined with var,let and const keywords followed by variable name followed by value
+    var a=10;
+    let b=20;
+    const c=30;
+    console.log(a,b,c)
+
+
+    variable terms
+        variable declaration
+        var a;
+
+        undefined 
+        console.log(a);
+
+        assignment
+        var b;
+        b=20;
+
+        initialization
+        var b=30;
+
+        not defined
+        console.log(d)// d is not initialization
+
+
+        hoisting 
+        it is a behaviour of the java script where the declaration of a variable an functions are moved to top even before the execution
+   
+        datatypes
+        1) primitive datatype
+            a) which stores the single values
+            b) which are immutable
+            c) which stores in stack
+
+            i) Strings
+                it is a collections of characters that are enclosed in ' ' or " " or ` `
+
+
+        2) Non Primitive datatypes
+            a) which stores multiple values
+            b) which are mutable
+            c) which stores in heap
+
+        
+        3)boolean 
+        true or false
+        var isadmin =true;
+        var isadmin=false;
+        var membership=true;
+        var isactive=true;
+        console.log(isadmin)
+
+
+
+        arrays
+            it is used to store multiple values in a single variables
+            it stores both homogenous and hetergenous
+            it can be accessed via numbered index
+            var arr=[1,true,'hello']
+            console.log(arr)
+
+        objects
+            it is used to store the collection of data in ket value pairs
+            it can be accessed by named indexing
+
+            let obj={
+            batchno:2,
+            batchcount:25,
+            pythonbatchno:3
+            }
+            console.log(obj)
+        -->
+</head>
+<body>
+    
+<div id="container"></div>
+
+     <script>
+      var marks=prompt('enter your marks')
+      var grade=''
+      if(marks>80)
+      {
+        grade='A'
+      }
+      else if(marks>35)
+      {
+        grade='B'
+      }
+      else{
+        grade='F'
+      }
+      let container=document.getElementById('container')
+      container.innerHTML=`your grade is <h1> ${grade}</h1>`
+     </script>
+
+</body>
+</html>

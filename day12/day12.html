@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #container 
+    {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+</style>
+<body>
+    <!-- 
+    loops
+    types of loops
+    for loop counter when we know the iterations
+    for(initialization; condition;updation)
+    {
+        block of code
+    }
+    for(let i=1;i<=10;i++)
+    {
+    console.log(i);
+    }
+
+    while loop - event controlled loop - when the number of iterations is unknown
+
+
+while(true)
+{
+    let inp=prompt('enter items')
+    console.log(inp)
+    if(inp=='done')
+    {
+        console.log('order completed')
+        break
+    }
+    
+}
+
+for in
+it is used to iterate the object, arrays and strings
+it will get the keys and indexes
+let arr=['html','css','js']
+for(let i in arr)
+{
+    console.log(arr[i]);//values
+    console.log(i);//indexes
+}
+
+for of
+let arr=['html','css','js']
+for(let i of arr)
+{
+    
+    console.log(i);
+}
+
+output:
+html
+css
+js
+
+
+functions
+    functions are block of reusable code that is used to perform a particular action when something invokes it
+
+    functions are defined with function keyword followed by function name followed by () may include parameters
+    followed by block of code
+    //function definition or declaration
+    function greet()
+    {
+    console.log('hello')}
+    //function calling or invoking
+    greet()
+
+    points in functions
+    1)function 
+    3) statements after return will  not be execeuted
+    4)named functions can only ne hoisted
+
+    we can eliminate () if there is single parameters
+
+
+
+    -->
+    <div id="container"></div>
+    <script>
+       let students =[
+        {name:'jack',marks:95},
+        {name:'jim',marks:85},
+        {name:'jessy',marks:78},
+        {name:'john',marks:36}
+       ]
+       for(i of students)
+       {
+        grade=''
+        if(i.marks>70)
+       {
+        grade='A'
+       }
+       else if(i.marks>35)
+       {
+        grade='B'
+       }
+       else{
+        grade='F'
+       }
+       let container=document.getElementById('container')
+       
+       let output=`
+       <div class='card'>
+        <h1>${i.name}</h1>
+        <div>${i.marks}</div>
+        <p>${grade}</p>
+        </div>
+       `
+       container.innerHTML+=output
+       }
+
+
+
+    //    function addtocart(callback)
+    //    {
+    //     console.log('products added to card')
+    //     callback(order)
+    //    }
+
+    //    function payment(callback)
+    //    {
+    //     setTimeout(()=>{
+    //         console.log('payment completed')
+    //         callback()
+    //     },7000)
+    //    }
+    //    function order() {
+    //     console.log('order placed')
+    //    }
+    //    addtocart(payment)
+
+    function outer() {
+        let count=0
+        console.log('outr function is executed')
+        return function () {
+            count++;
+            console.log(count)
+            console.log('inner function executed')
+        }
+    }
+    let a=outer()
+    a()
+    a()
+
+
+
+    </script>
+</body>
+</html>
